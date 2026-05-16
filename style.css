@@ -30,7 +30,7 @@ body
 {
     background: url('images/fond_jaune.png');
     font-family: 'Trebuchet MS', Arial, sans-serif;
-    color: #181818;
+    color: #111663;
 }
 
 
@@ -121,7 +121,7 @@ nav a
 nav a:hover
 
 {
-    color: #760001;
+    color: #7c0608;
     border-bottom: 3px solid #760001;
 }
 
@@ -133,7 +133,7 @@ nav a:hover
     border-radius: 5px;
     background: url('images/sanfrancisco.jpg') no-repeat;
     position: relative;
-    box-shadow: 0px 4px 4px #1c1a19;
+    box-shadow: 0px 4px 4px #3f5cdf;
     margin-bottom: 25px;
 }  
 
@@ -146,7 +146,7 @@ nav a:hover
     height: 33px;
     padding-top: 15px;
     padding-left: 4px;
-    background-color: rgb(24,24,24); /* Los navegadores antiguos leerán esto */
+    background-color: rgb(27, 25, 156); /* Los navegadores antiguos leerán esto */
     background-color: rgba(24,24,24,0.8); /* Los navegadores nuevos leerán esto */
     color: white;
     font-size: 0.8em;
@@ -215,7 +215,7 @@ aside
 {
     position: relative;
     width: 235px;
-    background-color: #706b64;
+    background-color: #1a40e7;
     box-shadow: 0px 2px 5px #1c1a19;
     border-radius: 5px;
     padding: 10px;
